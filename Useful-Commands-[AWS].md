@@ -9,7 +9,7 @@ scp -i [key.pem] -r [directory] ec2-user@[server-public-DNS]:~/
 scp -i [key.pem] -r [directory] ec2-user@[server-public-DNS]:~/var/www/html
 ```
 
-### After changing `wp-content` folders
+### Give necessary permissions to wp-content folder (after changing `wp-content` folders)
 ```
 sudo chgrp -R www /var/www
 
