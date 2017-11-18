@@ -22,4 +22,6 @@ sudo service httpd restart
 ```
 
 Installing GD library
+```
 sudo yum install php70-gd
+```
