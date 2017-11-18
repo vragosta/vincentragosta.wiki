@@ -20,3 +20,6 @@ find /var/www -type d -exec sudo chmod 2775 {} \;
 find /var/www -type f -exec sudo chmod 0664 {} \;
 sudo service httpd restart
 ```
+
+Installing GD library
+sudo yum install php70-gd
